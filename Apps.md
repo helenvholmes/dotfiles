@@ -15,6 +15,8 @@ exactly as it appears in Applications (without `.app`).
 | DecentSampler | Free sampler for sample-library instruments | Decent Samples (by Decidedly) |
 | qbittorrent | Torrents. Homebrew disabled its cask in 2026 (fails Gatekeeper) | [qbittorrent.org](https://www.qbittorrent.org) |
 | OpenEmu | Retro game emulator. Homebrew disabled its cask in 2026 | [openemu.org](https://openemu.org) |
+| FUJIFILM X Webcam | Use a Fujifilm X camera as a webcam (older app) | Fujifilm's site (bundle `com.fujifilm.XWebcam.Activation`) |
+| FUJIFILM X Webcam 2 | Settings for Fujifilm X Webcam 2 | Fujifilm's site (bundle `com.fujifilm.XWebcam.settings`) |
 | BookBox | A Safari web app for my book-box project | Safari → open the site → File → Add to Dock |
 
 **Steam games** (Hollow Knight, Disco Elysium, GRIS…) come back from the Steam library;

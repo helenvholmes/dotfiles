@@ -24,14 +24,23 @@ brew "git"
 brew "fnm"
 # Simple zero-configuration command-line HTTP server
 brew "http-server"
+# Object storage server (S3-compatible) and its command-line client
+brew "minio"
+brew "minio-mc"
 # Port scanning utility for large networks
 brew "nmap"
+# Run large language models locally
+brew "ollama"
+# Object-relational database system
+brew "postgresql@16"
 # Ruby version manager
 brew "rbenv"
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
 # Search and rewrite code by its structure (used by the ast-grep agent skill)
 brew "ast-grep"
+# Static analysis and lint tool for (ba)sh scripts
+brew "shellcheck"
 # Safe, concurrent, practical language
 brew "rust"
 # Nodejs-based tool for optimizing SVG vector graphics files

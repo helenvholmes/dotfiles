@@ -17,6 +17,8 @@ cask "signal"
 # Media and reading
 cask "audacity"
 cask "calibre"
+# Screen recording and streaming
+cask "obs"
 cask "spotify"
 cask "vlc"
 # Kindle and Android file transfer
