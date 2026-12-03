@@ -64,6 +64,16 @@
             "command": "/Users/helen/.config/iterm2/cc-status"
           }
         ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/helen/code/dotfiles/ai/hooks/block-claude-attribution.sh",
+            "timeout": 10
+          }
+        ]
       }
     ],
     "SessionEnd": [
