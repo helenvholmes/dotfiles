@@ -34,6 +34,7 @@ cask "steam"
 # App Store
 mas "1Password for Safari", id: 1569813296
 mas "Brother iPrint&Scan", id: 1193539993
+mas "Copilot", id: 1447330651
 mas "Genki Arcade", id: 1555925018
 mas "iA Presenter", id: 6746414429
 mas "iA Writer", id: 775737590
