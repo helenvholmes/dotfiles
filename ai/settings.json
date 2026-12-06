@@ -1,4 +1,8 @@
 {
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
   "permissions": {
     "allow": [
       "Bash(ssh *)"
@@ -191,6 +195,9 @@
     "type": "command",
     "command": "'/Applications/Dots.app/Contents/Helpers/dots' statusline claude"
   },
+  "enabledPlugins": {
+    "pastel@dotfiles": true
+  },
   "extraKnownMarketplaces": {
     "dotfiles": {
       "source": {
@@ -199,11 +206,37 @@
       }
     }
   },
-  "enabledPlugins": {
-    "pastel@dotfiles": true
-  },
-  "attribution": {
-    "commit": "",
-    "pr": ""
+  "agentPushNotifEnabled": true,
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "autoCompactWindow": "auto"
+    },
+    "claude-fable-5-2": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-sonnet-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-haiku-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5-1": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-sonnet-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-4-8": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-4-7": {
+      "autoCompactWindow": 1000000
+    }
   }
 }
