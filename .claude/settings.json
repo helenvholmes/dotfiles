@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bin/apps-check)",
+      "Bash(./bin/apps-check)"
+    ],
+    "deny": [
+      "Read(~/.zshrc.local)"
+    ]
+  }
+}
